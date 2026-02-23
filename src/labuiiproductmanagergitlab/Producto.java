@@ -11,7 +11,13 @@ public class Producto {
 
     public Producto(String nombre, double precio) {
         this.nombre = nombre;
-        this.precio = precio;
+        
+        if (precio < 0) {
+            this.precio = 0;
+            System.out.println("Precio invalido. Se asigna 0.");
+        } else {
+            this.precio = precio;
+        }
     }
 
     public void mostrarInformacion() {
