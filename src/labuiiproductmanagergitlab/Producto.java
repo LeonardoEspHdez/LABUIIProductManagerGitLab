@@ -19,4 +19,7 @@ public class Producto {
         System.out.println("Precio: $" + precio);
     }
 
+    public double calcularDescuento(double porcentaje) {
+        return precio - (precio * porcentaje / 100);
+    }
 }
